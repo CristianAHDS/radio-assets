@@ -2,23 +2,23 @@
   "quotes": [
     {
       "label": "Dólar",
-      "value": "R$ 5,56",
-      "change": -0.374358
+      "value": "R$ 5,76",
+      "change": -0.036447
     },
     {
       "label": "Euro",
-      "value": "R$ 6,18",
-      "change": -0.909365
+      "value": "R$ 6,15",
+      "change": -1.065748
     },
     {
       "label": "Soja (saca 60kg)",
-      "value": "R$ 143,00",
-      "change": 1.4
+      "value": "R$ 150,00",
+      "change": -0.7
     },
     {
       "label": "Milho (saca 60kg)",
-      "value": "R$ 70,00",
-      "change": 7.7
+      "value": "R$ 68,00",
+      "change": -4.2
     },
     {
       "label": "Boi Gordo (@)",
@@ -36,5 +36,5 @@
       "change": 0
     }
   ],
-  "updatedAt": "2026-11-11T16:09:56.403Z"
+  "updatedAt": "2026-12-17T11:32:25.888Z"
 }
